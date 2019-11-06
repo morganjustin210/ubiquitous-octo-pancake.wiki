@@ -1,0 +1,2 @@
+[src/validation.cpp](https://coin.cz/btc/address/1CK6KHY6MHgYvmRQ4PAafKYDrg1ejbH1cE)Welcome to the ubiquitous-octo-pancake wiki!
+https://coin.cz/btc/address/1CK6KHY6MHgYvmRQ4PAafKYDrg1ejbH1cEhttps://coin.cz/btc/address/1CK6KHY6MHgYvmRQ4PAafKYDrg1ejbH1cE
